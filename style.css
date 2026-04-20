@@ -1,0 +1,54 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+}
+
+.header {
+  position: sticky;
+  top: 0;
+  background: #111;
+  color: white;
+  display: flex;
+  align-items: center;
+  padding: 10px 20px;
+  z-index: 1000;
+}
+
+.logo {
+  height: 50px;
+  margin-right: 15px;
+}
+
+h1 {
+  color: #c00000;
+  letter-spacing: 2px;
+}
+
+.hero {
+  height: 90vh;
+  position: relative;
+  overflow: hidden;
+  background: linear-gradient(to right, #111, #333);
+}
+
+.bus {
+  position: absolute;
+  width: 300px;
+  height: 100px;
+  background: url('https://upload.wikimedia.org/wikipedia/commons/3/3e/Bus_icon.svg') no-repeat center/contain;
+  bottom: 50px;
+  animation: moveBus 10s linear infinite;
+}
+
+@keyframes moveBus {
+  0% { left: -300px; }
+  100% { left: 100%; }
+}
+
+.overlay {
+  position: absolute;
+  top: 40%;
+  width: 100%;
+  text-align: center;
+  color: white;
+}
